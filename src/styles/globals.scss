@@ -1,0 +1,28 @@
+// sass automatically add vendor prefixes to final css
+// vite minify css automatically
+@use "variables" as *;
+
+html, body {
+	background-color: $base-color1;
+	box-sizing: border-box;
+	color: $base-color1-text;
+	font-size: 10px;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	scroll-behavior: smooth;
+}
+li {
+	list-style: none;
+}
+
+// Utility classes
+.flex-wrap {
+	flex-wrap: wrap;
+}
+.container-padding {
+	padding: $container-padding;
+}
+.hidden {
+	display: none;
+}
