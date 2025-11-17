@@ -1,0 +1,47 @@
+// first try to see if use has the font using local
+// font-display: swap; first use another font till your font is completely downloaded
+@font-face {
+	font-display: swap;
+	font-family: "LobsterTwo";
+	font-style: italic;
+	font-weight: 700;
+	src:
+		url("../fonts/Lobster_Two./LobsterTwo-BoldItalic.woff2") format("woff2"),
+		url("../fonts/Lobster_Two./LobsterTwo-BoldItalic.woff") format("woff"),
+		url("../fonts/Lobster_Two./LobsterTwo-BoldItalic.ttf") format("truetype");
+}
+@font-face {
+	font-display: swap;
+	font-family: "Lexend";
+	font-style: normal;
+	font-weight: 100 900;
+	src:
+		url("../fonts/Lexend_Deca./LexendDeca-VariableFont_wght.woff2") format("woff2"),
+		url("../fonts/Lexend_Deca./LexendDeca-VariableFont_wght.woff") format("woff"),
+		url("../fonts/Lexend_Deca./LexendDeca-VariableFont_wght.ttf") format("truetype");
+}
+
+// Sass variables exist only at compile-time.
+// colors
+$primary-color: #79c99e;
+$secondary-color: #a3d9ff;
+$accent-color: #cc2936;
+$base-color1: #36393b;
+$base-color2: #938ba1;
+$primary-color-text: #002d1a;
+$secondary-color-text: #002d2b;
+$accent-color-text: #ffcfcf;
+$base-color1-text: darkturquoise;
+$base-color2-text: navy;
+
+// spaces
+$container-padding: 0.4em;
+
+// fonts
+$header-font: "LobsterTwo";
+$base-font: "Lexend";
+
+// z-indexes
+
+// breakpoints
+// defined in breakpoints.js

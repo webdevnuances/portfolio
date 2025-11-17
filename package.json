@@ -9,8 +9,9 @@
 	"main": "script.js",
 	"scripts": {
 		"copy:css": "cp node_modules/normalize.css/normalize.css src/styles/3rd_party/",
-		"prebuild": "npm run copy:css",
-		"dev": "vite",
+		"generate:breakpoints": "node src/scripts/generate_breakpoints.js",
+		"prebuild": "npm run copy:css && npm run generate:breakpoints",
+		"dev": "npm run prebuild && vite",
 		"preview": "vite preview",
 		"build": "npm run prebuild && vite build",
 		"clean": "npm cache clean --force && rm -rf node_modules && rm -rf package-lock.json && rm -rf dist"

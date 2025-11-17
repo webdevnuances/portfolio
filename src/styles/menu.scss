@@ -1,10 +1,25 @@
+@use "sass:map";
 @use "variables" as *;
+@use "_breakpoints" as *;
+
+@mixin hover-effect($color: $accent-color) {
+	&:hover {
+		color: $color;
+		cursor: pointer;
+	}
+}
+
+@mixin icon-size($size: 3rem) {
+	height: $size;
+	width: $size;
+}
 
 .menu-container {
 	align-items: center;
 	background-color: $primary-color;
 	color: $primary-color-text;
 	display: flex;
+	font-family: $header-font;
 	justify-content: space-between;
 	position: sticky;
 	top: 0;
@@ -19,58 +34,52 @@
 .brand-text {
 	display: flex;
 	flex-direction: column;
-	font-size: 2rem;
-	&:hover {
-		color: $accent-color;
-		cursor: pointer;
-	}
+	font-size: 2.1rem;
+	@include hover-effect();
 }
 
 .brand-logo {
 	fill: $primary-color-text;
-	height: 6rem;
-	width: 6rem;
+	height: 5.5rem;
+	width: 5.5rem;
 
-	&:hover {
-		cursor: pointer;
-		fill: $accent-color;
-	}
+	@include hover-effect();
 }
 
-.menu-icon, .social-icon {
+%menu-icon-base {
 	color: $primary-color-text;
 	cursor: pointer;
-	height: 3rem;
+	@include icon-size();
 	margin-right: 1rem;
-	width: 3rem;
 
-	&:hover {
-		color: $accent-color;
-		cursor: pointer;
-	}
+	@include hover-effect();
 }
 
 .menu-icon {
-	@media screen and (min-width: $break-small) {
+	@extend %menu-icon-base;
+	@media screen and (min-width: map.get($breakpoints, small)) {
 		display: none;
 	}
+}
+
+.social-icon {
+	@extend %menu-icon-base;
 }
 
 .menu-list {
 	background-color: $secondary-color;
 	color: $secondary-color-text;
 	flex-direction: column;
-	font-size: 2rem;
+	// top and height in mobile automatically calculated with javascript
+	font-size: 3rem;
 	position: fixed;
 	right: 0;
-	top: 0;
 	width: 25rem;
 
-	@media screen and (min-width: $break-small) {
+	@media screen and (min-width: map.get($breakpoints, small)) {
 		background-color: $primary-color;
 		display: flex;
 		flex-direction: row;
-		margin: 0 auto;
 		position: static;
 		right: auto;
 		top: auto;
@@ -78,10 +87,76 @@
 	}
 }
 
+.menu-list a {
+	color: $secondary-color-text;
+
+	@media screen and (min-width: map.get($breakpoints, small)) {
+		color: $primary-color-text;
+	}
+}
+
 .menu-main-links {
-	@media screen and (min-width: $break-small) {
-		display: flex;
+	display: flex;
+	flex-direction: column;
+	gap: 3rem;
+	padding: 2rem;
+
+	@media screen and (min-width: map.get($breakpoints, small)) {
 		flex-direction: row;
 		gap: 0.5rem;
+	}
+	li {
+		margin-left: 0.5rem;
+		margin-right: auto;
+		width: fit-content;
+	}
+	li a {
+		@include hover-effect();
+		display: flex;
+		justify-content: flex-start;
+		position: relative;
+
+		&:hover {
+			@media screen and (min-width: map.get($breakpoints, small)) {
+				span {
+					transform: translateY(-55px);
+				}
+				svg {
+					opacity: 1;
+					transform: translateY(-50px);
+					visibility: visible;
+				}
+			}
+		}
+		svg, span {
+			flex: 0 0 content;
+		}
+		span {
+			display: inline-block;
+			line-height: 3rem;
+			margin-left: 1rem;
+
+			@media screen and (min-width: map.get($breakpoints, small)) {
+				margin-left: 0;
+				transition:
+					transform 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+					opacity 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+					color 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+			}
+		}
+		svg {
+			@include icon-size();
+			@media screen and (min-width: map.get($breakpoints, small)) {
+				left: 2rem;
+				opacity: 0;
+				position: absolute;
+				top: 5rem;
+				transition:
+					transform 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+					opacity 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+					color 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+				visibility: hidden;
+			}
+		}
 	}
 }
