@@ -24,15 +24,15 @@
 // Sass variables exist only at compile-time.
 // colors
 $primary-color: #79c99e;
-$secondary-color: #a3d9ff;
+$secondary-color: #52b4fa;
 $accent-color: #cc2936;
 $base-color1: #36393b;
-$base-color2: #938ba1;
-$primary-color-text: #002d1a;
-$secondary-color-text: #002d2b;
+$base-color2: #444e55;
+$primary-color-text: #004227;
+$secondary-color-text: #002f4e;
 $accent-color-text: #ffcfcf;
 $base-color1-text: darkturquoise;
-$base-color2-text: navy;
+$base-color2-text: rgb(0, 206, 136);
 
 // spaces
 $container-padding: 0.4em;
@@ -42,6 +42,7 @@ $header-font: "LobsterTwo";
 $base-font: "Lexend";
 
 // z-indexes
+$z-menu: 1000;
 
 // breakpoints
 // defined in breakpoints.js

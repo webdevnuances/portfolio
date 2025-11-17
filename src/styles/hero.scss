@@ -1,0 +1,30 @@
+@use "sass:map";
+@use "_breakpoints" as *;
+
+.hero {
+	background: linear-gradient(
+		180deg,
+		rgba(54, 57, 59, 0.8) 0%,
+		rgba(121, 201, 158, 0.2) 30%,
+		rgba(82, 180, 250, 0.2) 70%,
+		rgba(68, 78, 85, 1) 100%
+	) !important;
+}
+
+.introduction {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: wrap;
+	gap: 3rem;
+	text-align: center;
+	@media screen and (min-width: map.get($breakpoints, small)) {}
+
+	div {
+		display: flex;
+		flex-direction: column;
+	}
+}
+
+.introduction span {
+	font-size: 4rem;
+}

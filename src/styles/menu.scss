@@ -1,6 +1,6 @@
 @use "sass:map";
-@use "variables" as *;
 @use "_breakpoints" as *;
+@use "variables" as *;
 
 @mixin hover-effect($color: $accent-color) {
 	&:hover {
@@ -19,10 +19,16 @@
 	background-color: $primary-color;
 	color: $primary-color-text;
 	display: flex;
+	flex-wrap: wrap;
 	font-family: $header-font;
+	height: 7rem;
 	justify-content: space-between;
-	position: sticky;
+	left: 0;
+	padding: 0.8rem;
+	position: fixed;
+	right: 0;
 	top: 0;
+	z-index: $z-menu;
 }
 
 .brand-container {
@@ -119,7 +125,7 @@
 		&:hover {
 			@media screen and (min-width: map.get($breakpoints, small)) {
 				span {
-					transform: translateY(-55px);
+					transform: translateY(-70px);
 				}
 				svg {
 					opacity: 1;

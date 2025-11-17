@@ -1,0 +1,83 @@
+@use "sass:map";
+@use "_breakpoints" as *;
+@use "_variables" as *;
+
+.parts-container {
+	font-family: $base-font;
+	font-size: 2.2rem;
+	height: 85vh;
+	padding: 3rem;
+	&:first-child {
+		margin-top: 8.6rem;
+	}
+	&:nth-child(odd) {
+		background: linear-gradient(
+			135deg,
+			rgba(54, 57, 59, 1) 0%,
+			rgba(121, 201, 158, 0.2) 51%,
+			rgba(68, 78, 85, 1) 100%
+		);
+		color: $base-color1-text;
+	}
+	&:nth-child(even) {
+		background: linear-gradient(
+			225deg,
+			rgba(54, 57, 59, 1) 0%,
+			rgba(82, 180, 250, 0.2) 51%,
+			rgba(68, 78, 85, 1) 100%
+		);
+		color: $base-color2-text;
+	}
+
+	h1, h2, h3, h4, h5, h6 {
+		cursor: default;
+		font-family: $header-font;
+	}
+	h1 {
+		font-size: 7.5rem;
+	}
+	h2 {
+		font-size: 5.5rem;
+	}
+	h3 {
+		font-size: 3.5rem;
+	}
+	h4 {
+		font-size: 2.5rem;
+	}
+	&:nth-child(odd) {
+		h1, h2 {
+			color: $primary-color;
+		}
+		div:first-child {
+			align-items: center;
+			display: flex;
+			svg {
+				color: $primary-color;
+				height: 4rem;
+				margin-right: 1.5rem;
+				width: 4rem;
+			}
+		}
+	}
+	&:nth-child(even) {
+		h1, h2 {
+			color: $secondary-color;
+		}
+		div:first-child {
+			align-items: center;
+			display: flex;
+			svg {
+				color: $secondary-color;
+				height: 4rem;
+				margin-right: 1.5rem;
+				width: 4rem;
+			}
+		}
+	}
+
+	p {
+		margin: 0;
+		padding: 0;
+	}
+}
