@@ -11,7 +11,7 @@
       defer></script>
     <title>Ali Baghbani Portfolio Website - Frontend Web Developer</title>
   </head>
-  <body>
+  <body class="test-scrollbar-force">
     <!-- ----------------------------- HEADER ----------------------------- -->
     <header
       id="menu-container"
@@ -50,7 +50,7 @@
         <!-- MAIN LINKS -->
         <ul class="menu-main-links">
           <li>
-            <a href="#">
+            <a href="/">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 512 512">
@@ -61,17 +61,7 @@
               </svg><span>Home</span>
             </a>
           </li>
-          <li><a href="#">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 512 512">
-                <path
-                  fill="currentColor"
-                  d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zM224 160a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm-8 64l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24z"
-                />
-              </svg>
-              <span>About</span></a></li>
-          <li><a href="#">
+          <li><a href="#resume-section">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 512 512">
@@ -81,7 +71,7 @@
                 />
               </svg>
               <span>Resume</span></a></li>
-          <li><a href="#">
+          <li><a href="#skills-section">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 512 512">
@@ -91,7 +81,7 @@
                 />
               </svg>
               <span>Skills</span></a></li>
-          <li><a href="#">
+          <li><a href="#projects-section">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 576 512">
@@ -101,7 +91,7 @@
                 />
               </svg>
               <span>Projects</span></a></li>
-          <li><a href="#">
+          <li><a href="#videos-section">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 576 512">
@@ -112,7 +102,7 @@
               </svg>
               <span>Youtube</span></a>
           </li>
-          <li><a href="#">
+          <li><a href="#services-section">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 576 512">
@@ -122,7 +112,7 @@
                 />
               </svg>
               <span>Services</span></a></li>
-          <li><a href="#">
+          <li><a href="#contact-section">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 448 512">
@@ -160,42 +150,28 @@
     <main>
       <!-- HERO -->
       <section class="parts-container hero">
-        <div class="introduction">
-          <span>Hello World!</span>
-          <h1>I'm <br> Ali <br> Baghbani</h1>
-          <div>
-            <span>I'm a</span><br>
-            <!-- TODO: add dynamic text change -->
-            <span>Coder, Front-end Web Developer, Youtuber, Animal Lover</span>
+        <div class="hero-wrapper">
+          <div class="hero-image">
+            <img
+              src="src/images/profile.jpg"
+              alt="Ali Baghbani Profile">
+          </div>
+          <div class="introduction">
+            <span>Hello World!</span>
+            <h1>I'm <br> Ali <br> Baghbani</h1>
+            <div>
+              <span>I'm a</span><br>
+              <!-- TODO: add dynamic text change -->
+              <span>Coder, Front-end Web Developer, Youtuber, Animal Lover</span>
+            </div>
           </div>
         </div>
       </section>
-      <!-- ABOUT -->
-      <section class="parts-container">
-        <div>
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 512 512">
-            <path
-              fill="currentColor"
-              d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zM224 160a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm-8 64l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24z"
-            />
-          </svg>
-          <h2>About</h2>
-        </div>
-
-        <div>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores eum libero
-            ullam odit, alias nemo. Ducimus dolor molestiae magnam voluptate recusandae
-            amet hic unde temporibus reprehenderit eum ab, maiores aspernatur iure animi
-            nam? Cumque consequuntur minima omnis eligendi quos possimus voluptatibus a,
-            asperiores delectus animi laborum expedita aliquid quasi molestias.</p>
-          <picture></picture>
-        </div>
-      </section>
       <!-- RESUME -->
-      <section class="parts-container">
-        <div>
+      <section
+        id="resume-section"
+        class="parts-container resume">
+        <div class="header">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 512 512">
@@ -206,47 +182,59 @@
           </svg>
           <h2>Resume</h2>
         </div>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima asperiores quis
-          ex quos consectetur inventore nisi distinctio quibusdam ea obcaecati modi error,
-          vitae architecto sint ipsum in repellendus, adipisci ipsa veritatis totam at ad
-          dignissimos? Cupiditate consequuntur, qui at illum odio non sed magnam, delectus
-          dolorem aliquam asperiores sequi tenetur!</p>
-        <div>
-          <article>
-            <h3>Education</h3>
-            <section>
-              <h4>Bachelor of Software Engineering</h4>
-              <span><time datetime="">2010</time> - <time datetime="">2014</time></span>
-              <span>buin zahra university</span>
-              <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus nam
-                aspernatur soluta. Accusantium placeat nihil distinctio non rerum corrupti
-                magni?</p>
+        <p class="description">
+          I am a dedicated and highly motivated Full-Stack Web Developer with a passion
+          for building efficient, modern, and scalable web applications. Over the years, I
+          have honed my skills in both front-end and back-end technologies, creating
+          seamless user experiences while maintaining clean and maintainable code. My work
+          is focused on delivering high-quality software solutions that meet client
+          expectations and enhance business value. I thrive in collaborative environments,
+          enjoy solving complex problems, and continually strive to learn and adopt the
+          latest web development trends and best practices.</p>
+        <div class="res-parts">
+          <article class="res-part">
+            <h3 class="title">Certificates</h3>
+            <section class="res-sub-part">
+              <h4 class="sub-title">Git</h4>
+              <div class="sub-desc">
+                <time datetime="">2014</time>
+                <span>View <a href="">Certificate</a></span>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus
+                  nam aspernatur soluta. Accusantium placeat nihil distinctio non rerum
+                  corrupti magni?</p>
+              </div>
+            </section>
+            <section class="res-sub-part">
+              <h4 class="sub-title">Frontend Full Bootcamp</h4>
+              <div class="sub-desc">
+                <time datetime="">2016</time>
+                <span>View <a href="">Certificate</a></span>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus
+                  nam aspernatur soluta. Accusantium placeat nihil distinctio non rerum
+                  corrupti magni?</p>
+              </div>
             </section>
           </article>
-          <article>
-            <h3>Certificates</h3>
-            <section>
-              <h4>Git</h4>
-              <time datetime="">2014</time>
-              <span>View <a href="">Certificate</a></span>
-              <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus nam
-                aspernatur soluta. Accusantium placeat nihil distinctio non rerum corrupti
-                magni?</p>
-            </section>
-            <section>
-              <h4>Frontend Full Bootcamp</h4>
-              <time datetime="">2016</time>
-              <span>View <a href="">Certificate</a></span>
-              <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus nam
-                aspernatur soluta. Accusantium placeat nihil distinctio non rerum corrupti
-                magni?</p>
+          <article class="res-part">
+            <h3 class="title first">Education</h3>
+            <section class="res-sub-part">
+              <h4 class="sub-title">Bachelor of Software Engineering</h4>
+              <div class="sub-desc">
+                <span><time datetime="">2010</time> - <time datetime="">2014</time></span>
+                <span>buin zahra university</span>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus
+                  nam aspernatur soluta. Accusantium placeat nihil distinctio non rerum
+                  corrupti magni?</p>
+              </div>
             </section>
           </article>
         </div>
       </section>
       <!-- SKILLS -->
-      <section class="parts-container">
-        <div>
+      <section
+        id="skills-section"
+        class="parts-container">
+        <div class="header">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 512 512">
@@ -271,8 +259,10 @@
         </section>
       </section>
       <!-- PROJECTS -->
-      <section class="parts-container">
-        <div>
+      <section
+        id="projects-section"
+        class="parts-container">
+        <div class="header">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 576 512">
@@ -286,8 +276,10 @@
         <div></div>
       </section>
       <!-- YOUTUBE -->
-      <section class="parts-container">
-        <div>
+      <section
+        id="videos-section"
+        class="parts-container">
+        <div class="header">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 576 512">
@@ -301,8 +293,10 @@
         <div></div>
       </section>
       <!-- SERVICES -->
-      <section class="parts-container">
-        <div>
+      <section
+        id="services-section"
+        class="parts-container">
+        <div class="header">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 576 512">
@@ -331,8 +325,10 @@
         </article>
       </section>
       <!-- CONTACT -->
-      <section class="parts-container">
-        <div>
+      <section
+        id="contact-section"
+        class="parts-container">
+        <div class="header">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 448 512">

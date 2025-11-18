@@ -1,5 +1,6 @@
-// order of import is like using layers in css
 @use "globals";
 @use "menu";
 @use "container";
 @use "hero";
+@use "resume";
+@import url("3rd_party/normalize.css") layer(reset);

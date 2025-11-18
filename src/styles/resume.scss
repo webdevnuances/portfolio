@@ -1,0 +1,62 @@
+@use "sass:map";
+@use "breakpoints" as *;
+@use "variables" as *;
+
+.resume {
+	.description {
+		margin-bottom: 3rem;
+	}
+
+	.res-parts {
+		display: flex;
+		flex-direction: column;
+		gap: 4rem;
+
+		@media screen and (min-width: map.get($breakpoints, small)) {
+			flex-direction: row;
+		}
+
+		.res-part {
+			display: flex;
+			flex-direction: column;
+			gap: 0.5rem;
+		}
+
+		.title {
+			color: $secondary-color;
+			margin-bottom: 0.5rem;
+		}
+
+		.res-sub-part {
+			margin-left: 2rem;
+
+			.sub-title {
+				color: $accent-color-text;
+				position: relative;
+				&::before {
+					border: 0.3rem solid $accent-color;
+					border-radius: 50%;
+					content: "";
+					height: 1.4rem;
+					left: -2.3rem;
+					position: absolute;
+					top: 0.3rem;
+					width: 1.4rem;
+				}
+			}
+
+			.sub-desc {
+				position: relative;
+				&::before {
+					border-left: 0.3rem solid $accent-color;
+					bottom: -0.85rem;
+					content: "";
+					left: -1.5rem;
+					position: absolute;
+					top: -0.8rem;
+					width: 10px;
+				}
+			}
+		}
+	}
+}

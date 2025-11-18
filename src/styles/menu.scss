@@ -1,5 +1,5 @@
 @use "sass:map";
-@use "_breakpoints" as *;
+@use "breakpoints" as *;
 @use "variables" as *;
 
 @mixin hover-effect($color: $accent-color) {
