@@ -19,6 +19,7 @@
 		scroll-behavior: smooth;
 		scrollbar-color: $primary-color $base-color1;
 		scrollbar-width: thin;
+		user-select: none;
 	}
 	ul, ol {
 		margin: 0;
