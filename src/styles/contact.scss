@@ -1,0 +1,104 @@
+@use "sass:map";
+@use "breakpoints" as *;
+@use "variables" as *;
+
+.contact {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 6rem;
+	justify-content: center;
+	margin: 1rem;
+	overflow: hidden;
+	@media screen and (min-width: map.get($breakpoints, medium)) {
+		align-items: flex-start;
+		flex-direction: row;
+	}
+
+	p {
+		max-width: 500px;
+	}
+}
+
+.contact-circle {
+	animation: 20s linear 0s infinite contact-table;
+	// border: 2px solid $accent-color;
+	border-radius: 50%;
+	height: 350px;
+	margin: 5rem;
+	position: relative;
+	width: 350px;
+
+	div {
+		animation: 20s linear 0s infinite item-rotate;
+		a {
+			svg {
+				color: $primary-color;
+				width: 50px;
+
+				&:hover {
+					color: $secondary-color;
+				}
+			}
+		}
+	}
+
+	.x {
+		position: absolute;
+		right: 150px;
+		top: -30px;
+	}
+	.instagram {
+		position: absolute;
+		right: 0;
+		top: 50px;
+	}
+	.telegram {
+		position: absolute;
+		right: 0;
+		top: 240px;
+	}
+	.youtube {
+		bottom: -30px;
+		position: absolute;
+		right: 150px;
+	}
+	.linkedin {
+		left: 0;
+		position: absolute;
+		top: 240px;
+	}
+	.gmail {
+		left: 0;
+		position: absolute;
+		top: 50px;
+	}
+}
+
+@keyframes contact-table {
+	0% {
+		transform: rotate(0deg);
+	}
+
+	50% {
+		transform: rotate(360deg);
+	}
+
+	100% {
+		transform: rotate(0deg);
+	}
+}
+
+@keyframes item-rotate {
+	0% {
+		transform: rotate(0deg);
+	}
+
+	50% {
+		transform: rotate(-360deg);
+	}
+
+	100% {
+		transform: rotate(0deg);
+	}
+}
