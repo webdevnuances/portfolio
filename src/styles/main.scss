@@ -5,5 +5,24 @@
 @use "resume";
 @use "skills";
 @use "services";
+@use "youtube";
 @use "contact";
 @import url("3rd_party/normalize.css") layer(reset);
+
+footer {
+	align-items: center;
+	display: flex;
+	font-size: 2rem;
+	gap: 3rem;
+	justify-content: center;
+	padding: 2rem;
+	text-align: center;
+
+	.copy-symbol {
+		font-size: 3rem;
+	}
+
+	.copy {
+		margin-left: -2.5rem;
+	}
+}

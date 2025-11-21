@@ -16,12 +16,29 @@
 	}
 
 	p {
+		font-size: 3rem;
 		max-width: 500px;
+
+		@media screen and (min-width: map.get($breakpoints, medium)) {
+			font-size: 3.5rem;
+			line-height: 6rem;
+		}
+
+		@media screen and (min-width: map.get($breakpoints, large)) {
+			font-size: 4rem;
+			line-height: 8rem;
+		}
+	}
+}
+
+.animation-stop-wrapper {
+	&:hover * {
+		animation-play-state: paused;
 	}
 }
 
 .contact-circle {
-	animation: 20s linear 0s infinite contact-table;
+	animation: 8s linear 0s infinite contact-table;
 	// border: 2px solid $accent-color;
 	border-radius: 50%;
 	height: 350px;
@@ -30,7 +47,8 @@
 	width: 350px;
 
 	div {
-		animation: 20s linear 0s infinite item-rotate;
+		animation: 8s linear 0s infinite item-rotate;
+
 		a {
 			svg {
 				color: $primary-color;
@@ -48,7 +66,7 @@
 		right: 150px;
 		top: -30px;
 	}
-	.instagram {
+	.github {
 		position: absolute;
 		right: 0;
 		top: 50px;
