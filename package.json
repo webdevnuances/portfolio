@@ -13,7 +13,7 @@
 		"prebuild": "npm run copy:css && npm run generate:breakpoints",
 		"dev": "npm run prebuild && vite",
 		"preview": "vite preview",
-		"build": "npm run prebuild && vite build",
+		"build": "npm run prebuild && vite build && cp dist/index.html /home/kali/MyFiles/ProgrammingProjects/websites/portfolio_pub && cp -r dist/assets /home/kali/MyFiles/ProgrammingProjects/websites/portfolio_pub",
 		"clean": "npm cache clean --force && rm -rf node_modules && rm -rf package-lock.json && rm -rf dist"
 	},
 	"devDependencies": {
