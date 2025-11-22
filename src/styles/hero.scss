@@ -33,6 +33,7 @@
 			@media screen and (min-width: map.get($breakpoints, small)) {
 				align-items: center;
 				flex-direction: row;
+				gap: 20vw;
 				justify-content: center;
 			}
 		}
@@ -74,12 +75,18 @@
 
 		span {
 			font-size: 4rem;
+			overflow: hidden;
 		}
 
 		div {
+			display: inline-block;
+			height: 200px;
+			overflow: hidden;
+			width: 300px;
 			.type-writer-cursor {
 				animation: cursor-blink 0.3s infinite cubic-bezier(0.19, 1, 0.22, 1);
 				color: $accent-color;
+				position: absolute;
 				text-shadow: 2px 2px 2px black;
 			}
 		}
