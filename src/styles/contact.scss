@@ -2,121 +2,124 @@
 @use "breakpoints" as *;
 @use "variables" as *;
 
-.contact {
-	align-items: center;
-	display: flex;
-	flex-direction: column;
-	gap: 6rem;
-	justify-content: center;
-	margin: 1rem;
-	overflow: hidden;
-	@media screen and (min-width: map.get($breakpoints, medium)) {
-		align-items: flex-start;
-		flex-direction: row;
-	}
-
-	p {
-		font-size: 3rem;
-		max-width: 500px;
-
+@layer other {
+	.contact {
+		align-items: center;
+		display: flex;
+		flex-direction: column;
+		gap: 6rem;
+		justify-content: center;
+		margin: 2rem;
+		overflow: hidden;
 		@media screen and (min-width: map.get($breakpoints, medium)) {
-			font-size: 3.5rem;
-			line-height: 6rem;
+			align-items: flex-start;
+			flex-direction: row;
+			margin: 8rem;
 		}
 
-		@media screen and (min-width: map.get($breakpoints, large)) {
-			font-size: 4rem;
-			line-height: 8rem;
-		}
-	}
-}
+		p {
+			font-size: 3rem;
+			max-width: 500px;
 
-.animation-stop-wrapper {
-	&:hover * {
-		animation-play-state: paused;
-	}
-}
+			@media screen and (min-width: map.get($breakpoints, medium)) {
+				font-size: 3.5rem;
+				line-height: 6rem;
+			}
 
-.contact-circle {
-	animation: 8s linear 0s infinite contact-table;
-	// border: 2px solid $accent-color;
-	border-radius: 50%;
-	height: 350px;
-	margin: 5rem;
-	position: relative;
-	width: 350px;
-
-	div {
-		animation: 8s linear 0s infinite item-rotate;
-
-		a {
-			svg {
-				color: $primary-color;
-				width: 50px;
-
-				&:hover {
-					color: $secondary-color;
-				}
+			@media screen and (min-width: map.get($breakpoints, large)) {
+				font-size: 4rem;
+				line-height: 8rem;
 			}
 		}
 	}
 
-	.x {
-		position: absolute;
-		right: 150px;
-		top: -30px;
-	}
-	.github {
-		position: absolute;
-		right: 0;
-		top: 50px;
-	}
-	.telegram {
-		position: absolute;
-		right: 0;
-		top: 240px;
-	}
-	.youtube {
-		bottom: -30px;
-		position: absolute;
-		right: 150px;
-	}
-	.linkedin {
-		left: 0;
-		position: absolute;
-		top: 240px;
-	}
-	.gmail {
-		left: 0;
-		position: absolute;
-		top: 50px;
-	}
-}
-
-@keyframes contact-table {
-	0% {
-		transform: rotate(0deg);
+	.animation-stop-wrapper {
+		&:hover * {
+			animation-play-state: paused;
+		}
 	}
 
-	50% {
-		transform: rotate(360deg);
+	.contact-circle {
+		animation: 8s linear 0s infinite contact-table;
+		// border: 2px solid $accent-color;
+		border-radius: 50%;
+		height: 350px;
+		margin: 5rem;
+		position: relative;
+		width: 350px;
+
+		div {
+			animation: 8s linear 0s infinite item-rotate;
+
+			a {
+				svg {
+					color: $primary-color;
+					width: 50px;
+
+					&:hover {
+						color: $secondary-color;
+					}
+				}
+			}
+		}
+
+		.x {
+			position: absolute;
+			right: 150px;
+			top: -30px;
+		}
+		.github {
+			position: absolute;
+			right: 0;
+			top: 50px;
+		}
+		.telegram {
+			position: absolute;
+			right: 0;
+			top: 240px;
+		}
+		.youtube {
+			bottom: -30px;
+			position: absolute;
+			right: 150px;
+		}
+		.linkedin {
+			left: 0;
+			position: absolute;
+			top: 240px;
+		}
+		.gmail {
+			left: 0;
+			position: absolute;
+			top: 50px;
+		}
 	}
 
-	100% {
-		transform: rotate(0deg);
-	}
-}
+	@keyframes contact-table {
+		0% {
+			transform: rotate(0deg);
+		}
 
-@keyframes item-rotate {
-	0% {
-		transform: rotate(0deg);
+		50% {
+			transform: rotate(360deg);
+		}
+
+		100% {
+			transform: rotate(0deg);
+		}
 	}
 
-	50% {
-		transform: rotate(-360deg);
-	}
+	@keyframes item-rotate {
+		0% {
+			transform: rotate(0deg);
+		}
 
-	100% {
-		transform: rotate(0deg);
+		50% {
+			transform: rotate(-360deg);
+		}
+
+		100% {
+			transform: rotate(0deg);
+		}
 	}
 }

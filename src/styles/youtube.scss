@@ -1,20 +1,22 @@
-.youtube-container {
-	display: flex;
-	flex-direction: column;
-	gap: 4rem;
+@layer other {
+	.youtube-container {
+		display: flex;
+		flex-direction: column;
+		gap: 4rem;
 
-	p {
-		font-size: 2.5rem;
-		line-height: 3.8rem;
-		margin: 0 auto;
-		max-width: 1200px;
+		p {
+			font-size: 2.5rem;
+			line-height: 3.8rem;
+			margin: 0 auto;
+			max-width: 1200px;
+		}
 	}
-}
 
-.youtube-videos {
-	display: grid;
-	gap: 3rem;
-	grid-auto-rows: 315px;
-	grid-template-columns: repeat(auto-fill, 560px);
-	justify-content: center;
+	.youtube-videos {
+		display: grid;
+		gap: 3rem;
+		grid-auto-rows: 315px;
+		grid-template-columns: repeat(auto-fill, 560px);
+		justify-content: center;
+	}
 }
